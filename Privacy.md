@@ -1,4 +1,4 @@
-                                                         Privacy Agreement
+                                                    Privacy Agreement
 
 "ZipRar Archive Pro - 2026" respects and protects the privacy of all users. To provide you with more accurate and personalized services, this app will use and disclose your personal information in accordance with the provisions of this Privacy Policy. The app will handle this information with great care and responsibility. Unless otherwise specified in this Privacy Policy, the app will not disclose or provide such information to third parties without your prior consent. This Privacy Policy will be updated periodically. By agreeing to the terms of service of this app, you are deemed to have accepted all the contents of this Privacy Policy. This Privacy Policy is an integral part of the app's terms of service.
 
